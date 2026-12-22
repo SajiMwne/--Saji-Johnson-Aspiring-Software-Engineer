@@ -1,51 +1,30 @@
-# 👋 Hi, I'm Saji Johnson
+# Hi, I'm Saji Johnson
 
-🎓 Engineering Student @ University of Greenwich  
-☕ Barista @ Benugo | Former Warehouse Admin @ Greencore  
-💻 Aspiring Software Engineer with a passion for tech + hospitality  
-📍 Based in West Drayton, UK
+I'm a second-year BSc Software Engineering student at the University of Greenwich in London, graduating in 2028. I enjoy algorithms, compilers, and working out how the same problem looks in different programming paradigms.
 
----
+I'm looking for a **summer 2027 software engineering internship**.
 
-## 🧠 About Me
+## Projects
 
-I'm a multi-skilled professional currently working in hospitality while pursuing a Bachelor of Engineering in Computer Software Engineering. My journey includes roles in logistics, administration, and customer service — all of which have sharpened my communication, adaptability, and problem-solving skills.
+**OutlookSim Email System** | Python, OOP
+An object-oriented email client with folder routing, read and flag states, date-based search, and text analytics for personal messages. Built as a pair project.
 
-I love blending tech with real-world applications, whether it's optimizing workflows in a warehouse or crafting the perfect latte. I'm now diving deeper into Python, data analysis, and web development to build tools that make everyday work smarter.
+**Functional Email Simulator** | Racket
+A stateless email system with retrieval by ID, sender filtering, sorting, soft deletion, and encryption of confidential messages. It uses recursion over immutable data. Built as a pair project.
 
----
+**London Underground Network Model** | Algorithms and data structures
+A team transit model. I built the core network backbone and integrated it with the other modules.
 
-## 🚀 Projects
+**Facial Recognition Accuracy Evaluation** | Introduction to AI
+A four-person project. I led the technical evaluation of model accuracy metrics.
 
-- 📊 **Warehouse Inventory Tracker**  
-  A Python-based tool to monitor and visualize stock movements.  
-  _Coming soon_
+## Skills
 
-- 🌐 **Portfolio Website**  
-  A responsive site to showcase my journey from coffee to code.  
-  _Coming soon_
+- **Languages:** Python, C++, Racket (Scheme), Prolog
+- **Compiler tools:** Flex, Bison
+- **Foundations:** data structures and algorithms, object-oriented and functional programming, unit and edge-case testing
+- **Maths:** linear algebra, calculus, numerical methods
 
-- 🤖 **Simple Chatbot**  
-  Built with Python and NLP libraries to simulate customer service interactions.  
-  _Coming soon_
+## Contact
 
----
-
-## 🛠️ Skills
-
-- Programming: Python, HTML/CSS, JavaScript  
-- Tools: Git, VS Code, Jupyter Notebook  
-- Soft Skills: Communication, Teamwork, Adaptability  
-- Hospitality: Barista Craft, Customer Service
-
----
-
-## 📫 Let's Connect
-
-- 📧 Email: sajiaji39@gmail.com  
-- 💼 LinkedIn: www.linkedin.com/in/saji-johnson-b6766725b
-- 🌍 Location: West Drayton, UK
-
----
-
-Thanks for stopping by! ☕👨‍💻
+[LinkedIn](https://linkedin.com/in/saji-johnson)
